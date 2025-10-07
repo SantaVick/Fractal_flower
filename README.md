@@ -1,0 +1,1 @@
+This project demonstrates how to work with fractals, specifically focusing on the Fractal Spiral Flower. It explores the mathematical beauty and recursive patterns behind fractal generation, offering a visual and code-based representation of this unique structure.
